@@ -1,0 +1,12 @@
+.canvas-container {
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+}
+
+.particle-trails {
+  position: fixed;
+  inset: 0;
+  z-index: 1;
+  pointer-events: none;
+}
